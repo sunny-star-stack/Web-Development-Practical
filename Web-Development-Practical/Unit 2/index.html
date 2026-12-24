@@ -1,0 +1,187 @@
+
+Registration
+ · HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+ 
+        body {
+            margin: 0;
+            padding: 40px 15px;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #e5e7eb;
+            color: #374151;
+        }
+ 
+        .container {
+            max-width: 650px;
+            margin: auto;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+ 
+        h1 {
+            margin: 0;
+            padding: 25px;
+            text-align: center;
+            background: #111827;
+            color: white;
+            border-bottom: 4px solid #c9a227;
+            font-family: Georgia, serif;
+        }
+ 
+        form,
+        .students {
+            padding: 25px 35px;
+        }
+ 
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: 600;
+        }
+ 
+        input,
+        select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #d1d5db;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+ 
+        fieldset {
+            margin-top: 15px;
+            border: 1px solid #d1d5db;
+            border-radius: 5px;
+        }
+ 
+        fieldset label {
+            display: inline-block;
+            margin: 5px 20px 5px 0;
+            font-weight: normal;
+        }
+ 
+        input[type="radio"] {
+            width: auto;
+        }
+ 
+        button {
+            width: 100%;
+            margin-top: 25px;
+            padding: 12px;
+            background: #111827;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+ 
+        button:hover {
+            background: #8a6d12;
+        }
+ 
+        h2 {
+            color: #111827;
+        }
+ 
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+ 
+        th,
+        td {
+            border: 1px solid #d1d5db;
+            padding: 10px;
+            text-align: left;
+        }
+ 
+        th {
+            background: #111827;
+            color: white;
+        }
+ 
+        tr:nth-child(even) {
+            background: #f3f4f6;
+        }
+    </style>
+</head>
+<body>
+ 
+    <div class="container">
+ 
+        <h1>Student Registration Form</h1>
+ 
+        <form>
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+ 
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+ 
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number"
+                   pattern="[0-9]{10}" maxlength="10" required>
+ 
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" required>
+ 
+            <fieldset>
+                <legend>Gender</legend>
+                <label><input type="radio" name="gender" value="male" required> Male</label>
+                <label><input type="radio" name="gender" value="female"> Female</label>
+                <label><input type="radio" name="gender" value="other"> Other</label>
+            </fieldset>
+ 
+            <label for="course">Course</label>
+            <select id="course" name="course" required>
+                <option value="">-- Select a course --</option>
+                <option>B.Tech</option>
+                <option>BCA</option>
+                <option>BBA</option>
+                <option>B.Com</option>
+            </select>
+ 
+            <button type="submit">Submit</button>
+        </form>
+ 
+        <div class="students">
+            <h2>Student Details</h2>
+            <table>
+                <tr>
+                    <th>Name</th>
+                    <th>Roll Number</th>
+                    <th>Course</th>
+                </tr>
+                <tr>
+                    <td>Sunny Kumar</td>
+                    <td>101</td>
+                    <td>B.Tech</td>
+                </tr>
+                <tr>
+                    <td>Rahul Sharma</td>
+                    <td>102</td>
+                    <td>BCA</td>
+                </tr>
+                <tr>
+                    <td>Priya Singh</td>
+                    <td>103</td>
+                    <td>BBA</td>
+                </tr>
+            </table>
+        </div>
+ 
+    </div>
+ 
+</body>
+</html>

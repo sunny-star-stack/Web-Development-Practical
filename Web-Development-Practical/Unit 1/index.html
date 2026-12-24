@@ -1,0 +1,149 @@
+
+Index
+ · HTML
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunny Kumar - Resume</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+ 
+        body {
+            margin: 0;
+            padding: 40px 15px;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #e5e7eb;
+            color: #374151;
+            line-height: 1.7;
+        }
+ 
+        .resume {
+            display: flex;
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        }
+ 
+        aside {
+            width: 35%;
+            background: #111827;
+            color: #e5e7eb;
+            padding: 40px 25px;
+            text-align: center;
+        }
+ 
+        aside img {
+            width: 180px;
+            height: 220px;
+            object-fit: cover;
+            border: 3px solid #c9a227;
+        }
+ 
+        aside h2 {
+            color: #c9a227;
+            border-bottom: 1px solid #374151;
+        }
+ 
+        aside ul {
+            list-style: none;
+            padding: 0;
+        }
+ 
+        aside a {
+            color: #c9a227;
+        }
+ 
+        main {
+            width: 65%;
+            padding: 40px;
+        }
+ 
+        h1 {
+            margin: 0;
+            font-family: Georgia, serif;
+            font-size: 40px;
+            color: #111827;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+ 
+        .title {
+            margin-top: 5px;
+            color: #8a6d12;
+            border-bottom: 3px solid #c9a227;
+            padding-bottom: 15px;
+        }
+ 
+        h2 {
+            margin-top: 30px;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #111827;
+            padding-bottom: 6px;
+        }
+ 
+        main h2 {
+            border-bottom: 1px solid #d1d5db;
+        }
+ 
+        @media (max-width: 650px) {
+            .resume {
+                flex-direction: column;
+            }
+ 
+            aside,
+            main {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+ 
+    <div class="resume">
+ 
+        <aside>
+            <!-- Keep your photo in the same folder and name it photo.jpg -->
+            <img src="myphoto.jpeg" alt="Sunny Kumar">
+ 
+            <h2>Hobbies</h2>
+            <ul>
+                <li>Playing Badminton</li>
+                <li>Singing</li>
+                <li>Playing Cricket</li>
+            </ul>
+ 
+            <h2>Connect</h2>
+            <!-- Replace your-username with your GitHub username -->
+            <p><a href="https://github.com/your-username" target="_blank">GitHub Profile</a></p>
+        </aside>
+ 
+        <main>
+            <h1>Sunny Kumar</h1>
+            <p class="title">Student at Rungta International Skills University</p>
+ 
+            <h2>Profile</h2>
+            <p>
+                I am Sunny Kumar, a student at Rungta International Skills University.
+                I grew up in Patna. Outside my studies, I enjoy playing badminton%
+                and cricket, and I love singing.
+            </p>
+ 
+            <h2>Education</h2>
+            <ul>
+                <li><strong>University</strong> - Rungta International Skills University</li>
+                <li><strong>12th</strong> - DAV School</li>
+                <li><strong>10th</strong> - BD Public School</li>
+            </ul>
+        </main>
+ 
+    </div>
+ 
+</body>
+</html>
